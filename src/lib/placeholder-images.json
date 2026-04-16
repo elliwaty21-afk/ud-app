@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-dashboard",
+      "description": "Dashboard keuangan profesional",
+      "imageUrl": "https://picsum.photos/seed/cuan1/1200/800",
+      "imageHint": "financial dashboard"
+    },
+    {
+      "id": "analysis-bg",
+      "description": "Analisis data bisnis",
+      "imageUrl": "https://picsum.photos/seed/cuan2/600/400",
+      "imageHint": "data analysis"
+    }
+  ]
+}
